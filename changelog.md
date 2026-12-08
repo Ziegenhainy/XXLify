@@ -1,5 +1,5 @@
 # v1.3.8
-* Now it's on mac and IOS
+* Now it's on mac
 
 # v1.3.7
 * Updated for Geode 6.0.0-beta.1
